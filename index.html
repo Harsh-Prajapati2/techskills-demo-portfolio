@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riya Patel | AI Tools & Automation Portfolio — Bharuch</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E3A8A',
+            },
+            brand: {
+              50: '#EFF6FF',
+              100: '#DBEAFE',
+              200: '#BFDBFE',
+              500: '#3B82F6',
+              600: '#2563EB',
+              700: '#1D4ED8',
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -5px rgba(37, 99, 235, 0.08)',
+            'card': '0 4px 20px -2px rgba(15, 23, 42, 0.05)',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-brand-600 selection:text-white overflow-x-hidden">
+
+  <!-- ==================== 1. STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-slate-100 transition-all">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Logo -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-navy-800 flex items-center justify-center text-white font-display font-bold text-lg shadow-sm group-hover:scale-105 transition-transform">
+            RP
+          </div>
+          <div>
+            <span class="font-display font-bold text-lg sm:text-xl text-navy-900 tracking-tight block leading-none">Riya Patel</span>
+            <span class="text-[11px] font-medium text-brand-600 tracking-wide">AI Portfolio</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#about" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">About</a>
+          <a href="#skills" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">AI Skills</a>
+          <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Projects</a>
+          <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA Button -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm hover:shadow transition-all">
+            <span>Let's Connect</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-brand-50 hover:text-brand-600 focus:outline-none transition-colors">
+          <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600 transition-colors">About Me</a>
+      <a href="#skills" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600 transition-colors">AI Skills & Tools</a>
+      <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600 transition-colors">Featured Projects</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600 transition-colors">Contact</a>
+      <div class="pt-2">
+        <a href="#contact" class="mobile-nav-link flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-brand-600 text-white font-semibold text-sm shadow-sm">
+          <span>Hire Me</span>
+          <i class="fa-solid fa-paper-plane text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/80 via-white to-white pt-12 pb-20 sm:pt-20 sm:pb-28">
+      <!-- Subtle Decorative Background Shapes -->
+      <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-96 h-96 bg-brand-100/60 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-80 h-80 bg-blue-100/50 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Hero Left Content -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <!-- Status Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm mb-6">
+              <span class="w-2 h-2 rounded-full bg-brand-600 animate-pulse"></span>
+              <span class="text-xs sm:text-sm font-semibold text-navy-800">Learning AI Tools at Kanan.co Tech Skills</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-navy-900 tracking-tight leading-[1.15] mb-5">
+              Hi, I'm <span class="text-brand-600">Riya Patel</span> — Turning Modern AI Tools into Smart Workflows.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+              An AI Tools & Automation Enthusiast based in <strong class="font-semibold text-navy-900">Bharuch, Gujarat</strong>. I help businesses and teams save hours every week using Generative AI, prompt engineering, and no-code productivity systems.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-base shadow-lg shadow-brand-600/25 hover:-translate-y-0.5 transition-all">
+                <i class="fa-solid fa-briefcase text-sm"></i>
+                <span>Hire Me</span>
+              </a>
+              <a href="#projects" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white hover:bg-brand-50 text-navy-900 border border-slate-200 hover:border-brand-200 font-semibold text-base shadow-sm transition-all">
+                <span>View Projects</span>
+                <i class="fa-solid fa-arrow-down text-xs text-brand-600"></i>
+              </a>
+            </div>
+
+            <!-- Quick Trust / Location Strip -->
+            <div class="mt-10 pt-6 border-t border-slate-200/70 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-slate-500">
+              <span class="flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot text-brand-600"></i> Bharuch, Gujarat
+              </span>
+              <span class="flex items-center gap-1.5">
+                <i class="fa-solid fa-graduation-cap text-brand-600"></i> Kanan.co Tech Skills
+              </span>
+              <span class="flex items-center gap-1.5">
+                <i class="fa-solid fa-circle-check text-emerald-500"></i> Open to Internships & Freelance
+              </span>
+            </div>
+          </div>
+
+          <!-- Hero Right Visual Card -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md">
+              <!-- Decorative Offset Card -->
+              <div class="absolute -inset-2 bg-gradient-to-tr from-brand-600 to-blue-400 rounded-3xl opacity-15 blur-lg"></div>
+              
+              <div class="relative bg-white rounded-3xl border border-slate-100 p-6 sm:p-8 shadow-soft">
+                <!-- Avatar & Header -->
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-brand-600 to-navy-800 flex items-center justify-center text-white shadow-md shrink-0 relative">
+                    <!-- Clean Stylized Avatar SVG -->
+                    <svg class="w-11 h-11 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/>
+                      <path d="M5 20v-1a7 7 0 0 1 14 0v1"/>
+                      <circle cx="18" cy="6" r="2.5" class="fill-brand-200 stroke-none"/>
+                    </svg>
+                    <span class="absolute -bottom-1 -right-1 w-5 h-5 bg-emerald-500 border-2 border-white rounded-full" title="Available for projects"></span>
+                  </div>
+                  <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold mb-1">AI Practitioner</span>
+                    <h2 class="font-display font-bold text-xl text-navy-900">Riya Patel</h2>
+                    <p class="text-xs sm:text-sm text-slate-500">Bharuch, Gujarat, India</p>
+                  </div>
+                </div>
+
+                <!-- Mini AI Toolkit Preview -->
+                <div class="bg-brand-50/70 rounded-2xl p-4 border border-brand-100 mb-5">
+                  <div class="flex items-center justify-between text-xs font-semibold text-navy-800 mb-3">
+                    <span>CURRENT AI STACK</span>
+                    <span class="text-brand-600">2026 Cohort</span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <div class="bg-white p-2.5 rounded-xl border border-slate-100 flex items-center gap-2 shadow-xs">
+                      <i class="fa-solid fa-wand-magic-sparkles text-brand-600 text-sm"></i>
+                      <span class="text-xs font-semibold text-slate-700">Prompt Design</span>
+                    </div>
+                    <div class="bg-white p-2.5 rounded-xl border border-slate-100 flex items-center gap-2 shadow-xs">
+                      <i class="fa-solid fa-robot text-brand-600 text-sm"></i>
+                      <span class="text-xs font-semibold text-slate-700">LLMs & Agents</span>
+                    </div>
+                    <div class="bg-white p-2.5 rounded-xl border border-slate-100 flex items-center gap-2 shadow-xs">
+                      <i class="fa-solid fa-palette text-brand-600 text-sm"></i>
+                      <span class="text-xs font-semibold text-slate-700">AI Visuals</span>
+                    </div>
+                    <div class="bg-white p-2.5 rounded-xl border border-slate-100 flex items-center gap-2 shadow-xs">
+                      <i class="fa-solid fa-diagram-project text-brand-600 text-sm"></i>
+                      <span class="text-xs font-semibold text-slate-700">No-Code Flows</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Training Affiliation Footer -->
+                <div class="flex items-center justify-between text-xs text-slate-500 pt-1">
+                  <span class="flex items-center gap-1.5 font-medium text-slate-700">
+                    <i class="fa-solid fa-award text-brand-600"></i> Kanan.co Tech Skills
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-semibold">3 Live Demos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ABOUT SECTION ==================== -->
+    <section id="about" class="py-16 sm:py-24 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">About Me</span>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-navy-900 mt-3 mb-4">Bridging Practical Business Needs with Generative AI</h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            Hello! I'm <strong class="text-navy-900 font-semibold">Riya Patel</strong> from <strong class="text-navy-900 font-semibold">Bharuch, Gujarat</strong>. Currently upskilling in practical AI technologies at <strong class="text-brand-600 font-semibold">Kanan.co Tech Skills</strong>, I focus on applying modern AI tools to real-world tasks—from automating repetitive customer replies to creating high-converting marketing assets and structured study systems.
+          </p>
+        </div>
+
+        <!-- 3 Quick Highlight Cards / Stats -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-brand-50/60 border border-brand-100 hover:border-brand-300 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center text-lg mb-4 shadow-sm">
+              <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-wider text-brand-600 mb-1">Location</p>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2">Bharuch, Gujarat</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Rooted in Bharuch's growing commercial and educational community, supporting local businesses and remote teams alike.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-brand-50/60 border border-brand-100 hover:border-brand-300 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-navy-800 text-white flex items-center justify-center text-lg mb-4 shadow-sm">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-wider text-brand-600 mb-1">Training Program</p>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2">Kanan.co Tech Skills</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Hands-on, project-driven AI training focused on prompt architecture, productivity workflows, and applied generative tools.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-brand-50/60 border border-brand-100 hover:border-brand-300 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center text-lg mb-4 shadow-sm">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-wider text-brand-600 mb-1">Core Focus</p>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2">GenAI & Automation</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Designing reliable prompt templates, visual content kits, and no-code workflows that cut manual effort by up to 70%.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS SECTION ==================== -->
+    <section id="skills" class="py-16 sm:py-24 bg-slate-50/70 border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-100/70 px-3 py-1 rounded-full">Capabilities & Toolkit</span>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-navy-900 mt-3">AI Tools & Digital Skills</h2>
+          </div>
+          <p class="text-slate-600 text-sm sm:text-base max-w-md">
+            Practical proficiency built through daily labs and capstone assignments at Kanan.co Tech Skills.
+          </p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Skill 1 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-terminal"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Proficient</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Prompt Engineering & LLMs</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+              Structured system prompts, chain-of-thought reasoning, role-based templates, and output formatting.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">ChatGPT</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Claude</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Google Gemini</span>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-paintbrush"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200">Hands-On</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900 mb-2">AI Visual & Design Tools</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+              Generating brand-consistent social creatives, product mockups, ad banners, and clean slide decks.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Canva Magic Studio</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Midjourney</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Adobe Firefly</span>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-gears"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200">Hands-On</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900 mb-2">No-Code AI Automation</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+              Connecting forms, spreadsheets, and email responders with AI classification and auto-drafting.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Zapier</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Make.com</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Google Workspace AI</span>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Proficient</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900 mb-2">AI Content & Research</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+              Synthesizing long PDFs, fact-checking sources, and drafting SEO-ready blogs and product copy.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Perplexity AI</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">NotebookLM</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Notion AI</span>
+            </div>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-chart-column"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200">Intermediate</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Data Analysis with AI</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+              Cleaning CSV datasets, generating spreadsheet formulas, and extracting visual business insights.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Excel + Copilot</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Google Sheets</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">ChatGPT Data Analyst</span>
+            </div>
+          </div>
+
+          <!-- Skill 6 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Core Practice</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900 mb-2">AI Ethics & Quality Review</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+              Human-in-the-loop verification, hallucination reduction, data privacy hygiene, and brand tone alignment.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Fact Verification</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Brand Guardrails</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS SECTION (3 CARDS) ==================== -->
+    <section id="projects" class="py-16 sm:py-24 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Student Portfolio</span>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-navy-900 mt-3 mb-4">Featured AI Projects</h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            Practical demo solutions designed and tested during my AI tools training at Kanan.co Tech Skills. Click any project to inspect the workflow and results.
+          </p>
+        </div>
+
+        <!-- 3 Project Cards Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+          <!-- Project Card 1 -->
+          <article class="flex flex-col bg-white rounded-3xl border border-slate-200/90 shadow-card hover:shadow-soft hover:border-brand-200 transition-all overflow-hidden group">
+            <!-- Card Top Visual Banner -->
+            <div class="h-44 bg-gradient-to-br from-brand-600 via-brand-700 to-navy-800 p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 bottom-0 opacity-15 translate-x-4 translate-y-4">
+                <i class="fa-solid fa-store text-8xl text-white"></i>
+              </div>
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-xs text-white text-xs font-semibold">Marketing & Content</span>
+                <span class="text-white/80 text-xs font-medium">#01</span>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-xs flex items-center justify-center text-white text-xl relative z-10">
+                <i class="fa-solid fa-bullhorn"></i>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-xl text-navy-900 group-hover:text-brand-600 transition-colors mb-2.5">
+                Local Business AI Content & Marketing Kit
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-1">
+                Automated social media captions, festive ad creatives, and SEO product descriptions for a Bharuch retail store using structured LLM prompts and AI design tools.
+              </p>
+
+              <!-- Tools Used Badges -->
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">ChatGPT</span>
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Canva AI</span>
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Midjourney</span>
+              </div>
+
+              <button onclick="openProjectModal(0)" class="w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-brand-600 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="flex flex-col bg-white rounded-3xl border border-slate-200/90 shadow-card hover:shadow-soft hover:border-brand-200 transition-all overflow-hidden group">
+            <!-- Card Top Visual Banner -->
+            <div class="h-44 bg-gradient-to-br from-navy-800 via-brand-700 to-blue-500 p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 bottom-0 opacity-15 translate-x-4 translate-y-4">
+                <i class="fa-solid fa-graduation-cap text-8xl text-white"></i>
+              </div>
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-xs text-white text-xs font-semibold">EdTech & Productivity</span>
+                <span class="text-white/80 text-xs font-medium">#02</span>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-xs flex items-center justify-center text-white text-xl relative z-10">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-xl text-navy-900 group-hover:text-brand-600 transition-colors mb-2.5">
+                Smart Study & Exam Prep Assistant
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-1">
+                Custom prompt templates and AI summarization workflow that converts dense lecture notes and PDFs into active-recall flashcards and timed practice quizzes.
+              </p>
+
+              <!-- Tools Used Badges -->
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Claude</span>
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">NotebookLM</span>
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Notion AI</span>
+              </div>
+
+              <button onclick="openProjectModal(1)" class="w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-brand-600 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="flex flex-col bg-white rounded-3xl border border-slate-200/90 shadow-card hover:shadow-soft hover:border-brand-200 transition-all overflow-hidden group">
+            <!-- Card Top Visual Banner -->
+            <div class="h-44 bg-gradient-to-br from-blue-600 via-brand-600 to-navy-900 p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 bottom-0 opacity-15 translate-x-4 translate-y-4">
+                <i class="fa-solid fa-headset text-8xl text-white"></i>
+              </div>
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-xs text-white text-xs font-semibold">No-Code Automation</span>
+                <span class="text-white/80 text-xs font-medium">#03</span>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-xs flex items-center justify-center text-white text-xl relative z-10">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-xl text-navy-900 group-hover:text-brand-600 transition-colors mb-2.5">
+                Automated Customer Inquiry Responder
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-1">
+                No-code AI workflow that automatically tags incoming customer queries by intent, logs them in Google Sheets, and drafts instant, polite replies for approval.
+              </p>
+
+              <!-- Tools Used Badges -->
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Zapier</span>
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Gemini</span>
+                <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-semibold">Google Sheets</span>
+              </div>
+
+              <button onclick="openProjectModal(2)" class="w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-brand-600 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT SECTION WITH WHATSAPP ==================== -->
+    <section id="contact" class="py-16 sm:py-24 bg-gradient-to-b from-brand-50/70 to-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl border border-slate-200/80 shadow-soft overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            
+            <!-- Left Info & Direct WhatsApp Panel -->
+            <div class="lg:col-span-5 bg-gradient-to-br from-navy-900 via-navy-800 to-brand-700 text-white p-8 sm:p-10 flex flex-col justify-between">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-blue-100 text-xs font-semibold mb-4">Get in Touch</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl mb-4">Let's Build Smarter Workflows Together</h2>
+                <p class="text-blue-100/90 text-sm sm:text-base leading-relaxed mb-8">
+                  Looking for an enthusiastic AI-skilled intern or freelance support for content, prompt engineering, or workflow automation? Reach out directly!
+                </p>
+
+                <!-- Contact Details List -->
+                <div class="space-y-4 mb-8">
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                      <i class="fa-solid fa-location-dot text-blue-200"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs text-blue-200 uppercase tracking-wider font-semibold">Location</p>
+                      <p class="text-sm sm:text-base font-medium">Bharuch, Gujarat, India</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                      <i class="fa-solid fa-envelope text-blue-200"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs text-blue-200 uppercase tracking-wider font-semibold">Email</p>
+                      <a href="mailto:riya.patel.ai.demo@example.com" class="text-sm sm:text-base font-medium hover:underline break-all">riya.patel.ai.demo@example.com</a>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                      <i class="fa-solid fa-building-columns text-blue-200"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs text-blue-200 uppercase tracking-wider font-semibold">Training Hub</p>
+                      <p class="text-sm sm:text-base font-medium">Kanan.co Tech Skills</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Prominent WhatsApp CTA Button -->
+              <div class="pt-4 border-t border-white/15">
+                <p class="text-xs text-blue-200 mb-3">Prefer an instant chat?</p>
+                <a
+                  href="https://wa.me/919876543210?text=Hi%20Riya%2C%20I%20saw%20your%20AI%20portfolio%20and%20would%20like%20to%20connect!"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-base shadow-lg shadow-black/20 hover:-translate-y-0.5 transition-all"
+                >
+                  <i class="fa-brands fa-whatsapp text-xl"></i>
+                  <span>Chat on WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Interactive Contact Form -->
+            <div class="lg:col-span-7 p-8 sm:p-10">
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-navy-900 mb-2">Send a Message</h3>
+              <p class="text-sm text-slate-500 mb-6">Fill out the quick form below and I'll get back to you promptly.</p>
+
+              <form id="contact-form" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-2">Your Name</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      placeholder="e.g., Aarav Shah"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:bg-white focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 outline-none transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-2">Email Address</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      placeholder="aarav@company.com"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:bg-white focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 outline-none transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="topic" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-2">How Can I Help?</label>
+                  <select
+                    id="topic"
+                    name="topic"
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:bg-white focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 outline-none transition-all"
+                  >
+                    <option value="Internship / Hiring Opportunity">Internship / Hiring Opportunity</option>
+                    <option value="AI Content & Marketing Kit">AI Content & Marketing Kit</option>
+                    <option value="Workflow Automation Project">No-Code AI Workflow Automation</option>
+                    <option value="General Networking">General Networking</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-2">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Tell me a little about your project or opportunity..."
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:bg-white focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 outline-none transition-all resize-none"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-md shadow-brand-600/20 transition-all cursor-pointer"
+                >
+                  <span>Send Message</span>
+                  <i class="fa-solid fa-paper-plane text-xs"></i>
+                </button>
+              </form>
+
+              <!-- Interactive Demo Submission Feedback Banner -->
+              <div id="form-feedback" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-emerald-600 text-lg mt-0.5"></i>
+                <div class="text-sm">
+                  <p class="font-bold">Thank you! Your demo message has been received.</p>
+                  <p class="text-emerald-700 mt-0.5">Riya Patel will review your inquiry and follow up shortly. For faster replies, feel free to use the WhatsApp button.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. FOOTER ==================== -->
+  <footer class="bg-white border-t border-slate-200/80 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="w-7 h-7 rounded-lg bg-brand-600 text-white font-display font-bold text-xs flex items-center justify-center">RP</span>
+        <p class="text-sm font-semibold text-navy-900">
+          Riya Patel <span class="text-slate-400 mx-1.5">•</span> <span class="text-slate-600 font-normal">Bharuch</span> <span class="text-slate-400 mx-1.5">•</span> <span class="text-brand-600 font-medium">Kanan.co Tech Skills</span>
+        </p>
+      </div>
+      <p class="text-xs text-slate-500">
+        © 2026 Riya Patel. Demo Student Portfolio built with modern AI workflows.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-900/60 backdrop-blur-xs" aria-modal="true" role="dialog">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-100 relative animate-[fadeIn_0.2s_ease-out]">
+      <!-- Close Button -->
+      <button onclick="closeProjectModal()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-50 text-slate-600 hover:text-brand-600 flex items-center justify-center transition-colors cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Modal Content Injected via JS -->
+      <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-bold mb-3"></span>
+      <h3 id="modal-title" class="font-display font-bold text-2xl text-navy-900 mb-3 pr-8"></h3>
+      <p id="modal-overview" class="text-sm sm:text-base text-slate-600 leading-relaxed mb-5"></p>
+
+      <div class="bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200/70 mb-5">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+          <i class="fa-solid fa-diagram-project text-brand-600"></i> AI Workflow Steps
+        </h4>
+        <ul id="modal-steps" class="space-y-2.5 text-sm text-slate-700"></ul>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t border-slate-100">
+        <div>
+          <span class="text-xs text-slate-400 block">Key Outcome</span>
+          <span id="modal-outcome" class="text-sm font-bold text-emerald-700"></span>
+        </div>
+        <a href="#contact" onclick="closeProjectModal()" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition-colors">
+          <span>Request Similar Solution</span>
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    // 1. Mobile Hamburger Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.classList.remove('fa-bars');
+        menuIcon.classList.add('fa-xmark');
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('fa-xmark');
+        menuIcon.classList.add('fa-bars');
+      }
+    });
+
+    // Close mobile menu when a link is tapped
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('fa-xmark');
+        menuIcon.classList.add('fa-bars');
+      });
+    });
+
+    // 2. Project Details Data & Modal Logic
+    const projectsData = [
+      {
+        category: "Marketing & Content • Project #01",
+        title: "Local Business AI Content & Marketing Kit",
+        overview: "Created a repeatable 30-day digital marketing kit tailored for a local retail store in Bharuch, combining brand-voice prompt templates with AI-assisted visual design.",
+        steps: [
+          "Built a reusable Brand Persona Prompt in ChatGPT to maintain consistent local tone in English and Hinglish.",
+          "Generated 30 days of Instagram captions, WhatsApp broadcast promos, and SEO product descriptions.",
+          "Designed matching festive promotional banners using Canva Magic Studio and Midjourney backgrounds."
+        ],
+        outcome: "Cut weekly content creation time from 6 hours to 45 minutes."
+      },
+      {
+        category: "EdTech & Productivity • Project #02",
+        title: "Smart Study & Exam Prep Assistant",
+        overview: "Designed an AI-powered study companion workflow for students to transform lengthy PDF chapters and class notes into structured revision guides and self-tests.",
+        steps: [
+          "Uploaded reference syllabus PDFs into NotebookLM & Claude for source-grounded summaries.",
+          "Engineered custom prompts to extract key definitions, formulas, and common exam pitfalls.",
+          "Auto-formatted Q&A flashcards and 15-question multiple-choice quizzes inside Notion."
+        ],
+        outcome: "100% source-grounded revision decks created in under 5 minutes per chapter."
+      },
+      {
+        category: "No-Code Automation • Project #03",
+        title: "Automated Customer Inquiry Responder",
+        overview: "Built a streamlined no-code automation pipeline that triages incoming website and form inquiries, classifies urgency, and prepares personalized draft responses.",
+        steps: [
+          "Connected a web inquiry form to Zapier to capture customer questions in real time.",
+          "Passed query text to Gemini to classify intent (Pricing, Support, Partnership) and sentiment.",
+          "Logged structured rows in Google Sheets and generated polite, context-aware email drafts."
+        ],
+        outcome: "Reduced initial response drafting time by 80% with zero missed leads."
+      }
+    ];
+
+    const projectModal = document.getElementById('project-modal');
+    const modalCategory = document.getElementById('modal-category');
+    const modalTitle = document.getElementById('modal-title');
+    const modalOverview = document.getElementById('modal-overview');
+    const modalSteps = document.getElementById('modal-steps');
+    const modalOutcome = document.getElementById('modal-outcome');
+
+    function openProjectModal(index) {
+      const project = projectsData[index];
+      if (!project) return;
+
+      modalCategory.textContent = project.category;
+      modalTitle.textContent = project.title;
+      modalOverview.textContent = project.overview;
+      modalOutcome.textContent = project.outcome;
+
+      modalSteps.innerHTML = project.steps
+        .map(step => `<li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1 text-xs"></i><span>${step}</span></li>`)
+        .join('');
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal when clicking outside dialog card or pressing Escape
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) {
+        closeProjectModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    // 3. Interactive Contact Form Demo Submission
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formFeedback.classList.remove('hidden');
+      contactForm.reset();
+      formFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  </script>
+</body>
+</html>
